@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="main">
+      <div class="inputs">
+        <div id="heading"><h3>Password Manager App</h3></div>
+        <button id="addInputs">+</button>
+      </div>
+      <form style="display: none;">
+        <label for="username">User Name: </label>
+        <input type="text" id="username">
+        <label for="Password">Password:</label>
+        <div id="pw" style="display: flex;">
+        <input type="password" id="Password">
+        <button id="eye">👁️</button>
+        </div>
+        <button id="save">save</button>
+        <button id="addNew">Add New</button>
+        <div id="err"></div>
+      </form>
+    </div>
+    <div id="savedDetails">
+      <ul>
+        <h4>Sl no.</h4>
+        <div id="slno" style="display: flex; flex-direction: column;"></div>
+      </ul>
+      <ul>
+        <h4>username</h4>
+        <div id="storedUsername" style="display: flex; flex-direction: column;"></div>
+      </ul>
+      <ul>
+        <h4>password</h4>
+        <div id="storedPassword" style="display: flex; flex-direction: column;"></div>
+      </ul>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
